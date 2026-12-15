@@ -181,9 +181,9 @@ function App() {
               Nueva edición · 14 de octubre
             </div>
             <h1 className="max-w-3xl text-[clamp(3.5rem,8vw,7rem)] font-bold leading-[0.92] tracking-[-0.065em]">
-              Diseña el futuro.
+              Neoland
               <span className="mt-1 block font-serif font-normal italic text-[#ff5a3d]">
-                Empieza por ti.
+                the best bootcamp
               </span>
             </h1>
             <p className="mt-8 max-w-xl text-lg leading-relaxed text-[#52605a] sm:text-xl">
