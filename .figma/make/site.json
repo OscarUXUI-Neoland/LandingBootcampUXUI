@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Presenta un bootcamp de UX/UI con información sobre el programa, sus beneficios y cómo inscribirse, para ayudar a futuros estudiantes a dar el siguiente paso.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
